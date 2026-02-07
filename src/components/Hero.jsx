@@ -2,6 +2,7 @@ import React from "react";
 import { Link as ScrollLink } from "react-scroll"; // Import Link from react-scroll
 import { FiChevronRight, FiExternalLink } from "react-icons/fi";
 import styles from "./Hero.module.css";
+import profileImage from "../assets/profile.jpeg";
 
 function Hero() {
   return (
@@ -48,7 +49,7 @@ function Hero() {
             <div className={styles.profileImage}>
               {/* Profile Picture */}
               <img
-                src="/public/profile.jpeg"
+                src={profileImage}
                 alt="Elhadj Bah - Full Stack Developer"
                 className={styles.profileImg}
                 onError={(e) => {
